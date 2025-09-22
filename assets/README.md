@@ -1,0 +1,1 @@
+All your assets go in this folder
